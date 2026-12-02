@@ -30,11 +30,11 @@ const CATEGORIES = [
 // Cada entrada: { id, name, desc, price, category, img, badges }
 // badges: etiqueta especial, ej ["Más vendido"]. Usa [] si no aplica.
 const PRODUCTS = [
-  { id: "Clasica", name: "Hamburguesa Clasica", desc: "Pan de finas hierbas + Carne + queso cheddar + salsa de tomate + mayonesa + lechuga + tomate + porcion de papas.", price: 3, category: "hamburguesas", img: "https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=800&auto=format&fit=crop", badges: [] },
-  { id: "Bacon", name: "Hamburguesa Bacon", desc: "Pan de queso con oregano + carne + tocino + lechuga + tomate + mayonesa + salsa de tomate + lamina de mozzarella + huevo + porcion de papas.", price: 4, category: "hamburguesas", img: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=800&auto=format&fit=crop", badges: [] },
+  { id: "Clasica", name: "Hamburguesa Clasica", desc: "Pan de finas hierbas + Carne + queso cheddar + salsa de tomate + mayonesa + lechuga + tomate + porcion de papas.", price: 3, category: "hamburguesas", img: "/i/hamburguesa clasica.jpeg", badges: [] },
+  { id: "Bacon", name: "Hamburguesa Bacon", desc: "Pan de queso con oregano + carne + tocino + lechuga + tomate + mayonesa + salsa de tomate + lamina de mozzarella + huevo + porcion de papas.", price: 4, category: "hamburguesas", img: "/i/hamburguesa completa.png", badges: [] },
   { id: "Completa", name: "Hamburguesa Completa", desc: "Pan de queso con oregano + doble carne + doble tocino + cheddar liquido + dos laminas de mozzarella + huevo + porcion de papas.", price: 5, category: "hamburguesas", img: "/i/hamburguesa completa.png", badges: ["Mas vendido"] },
   { id: "salchipapa", name: "Salchipapa", desc: "Papas fritas + paprika + salchichas + salsa de tomate + mayonesa y queso cheddar.", price: 3, category: "papasfritas", img: "/i/salchipapa.jpg", badges: [] },
-  { id: "papascheddar", name: "Papas Cheddar", desc: "Papas fritas + paprika + queso cheddar y papitas trituradas.", price: 2.5, category: "papasfritas", img: "/i/papascheddar.jpg", badges: [] },
+  { id: "papascheddar", name: "Papas Cheddar", desc: "Papas fritas + paprika + queso cheddar y papitas trituradas.", price: 2.5, category: "papasfritas", img: "/i/papa cheddar.JPEG", badges: [] },
   { id: "salchipapatocino", name: "Salchipapa con Tocino", desc: "Papas fritas + paprika + salchichas + tocino + salsa de tomate + mayonesa y queso cheddar.", price: 3.5, category: "papasfritas", img: "/i/salchipapatocino.jpg", badges: [] },
   { id: "papaschili", name: "Papas Chili", desc: "Papas fritas + paprika + chili + jalapeno + cheddar.", price: 3.5, category: "papasfritas", img: "/i/papas chili.jpg", badges: [] },
   { id: "papasmix", name: "Papas Mix", desc: "Papas fritas + paprika + salchichas + chili + jalapeno + mayonesa + salsa de tomate + cheddar.", price: 4, category: "papasfritas", img: "/i/papas mix1.jpg", badges: [] },
@@ -411,21 +411,6 @@ export default function App() {
             )}
           </div>
         </section>
-
-        {/* TIKTOK CTA */}
-        <div style={{ ...maxW, padding: "0 20px 60px" }}>
-          <div style={{ background: "linear-gradient(135deg, rgba(255,107,0,0.1), rgba(255,213,79,0.05))", border: "1px solid rgba(255,107,0,0.18)", borderRadius: 24, padding: 32, display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 20 }}>
-            <div>
-              <p style={{ margin: 0, fontSize: "0.8rem", color: "var(--bb-orange)", fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase" }}>Siguenos</p>
-              <h3 style={{ margin: "8px 0 4px", fontSize: "1.4rem", fontWeight: 900 }}>Estamos en TikTok</h3>
-              <p style={{ margin: 0, color: "rgba(255,248,238,0.55)", fontSize: "0.9rem" }}>Mira lo que preparamos cada dia.</p>
-            </div>
-            <motion.a whileHover={{ scale: 1.05 }} href="https://www.tiktok.com/@burgerlovers_12" target="_blank" rel="noreferrer"
-              className="bb-btn bb-btn-primary" style={{ textDecoration: "none" }}>
-              @burgerlovers_12 🎵
-            </motion.a>
-          </div>
-        </div>
 
         {/* FOOTER */}
         <footer className="bb-footer">
